@@ -10,6 +10,7 @@ const PAGINAS = [
   { id: "regulamento", nome: "Regulamento", ficheiro: "regulamento.html" },
   { id: "contactos", nome: "Contactos", ficheiro: "contactos.html" },
   { id: "consultar", nome: "Consultar inscrição", ficheiro: "consultar.html" },
+  { id: "secretaria", nome: "Secretaria Online", ficheiro: "secretaria-online.html" },
   { id: "inscricao", nome: "Fazer inscrição", ficheiro: "https://institutoaqsa.github.io/Inscricao/", destaque: true },
 ];
 
