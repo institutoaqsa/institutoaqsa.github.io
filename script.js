@@ -14,7 +14,7 @@ const PAGINAS = [
   { id: "inscricao", nome: "Fazer inscrição", ficheiro: "https://institutoaqsa.github.io/Inscricao/", destaque: true },
 ];
 
-// Notícias: acrescenta objetos aqui e aparecem na página Notícias.
+ Notícias: dia 08 Fevereiro de 2027 início das inscrições e validação da pré-inscrição.
 // Exemplo: { data: "2026-11-07", titulo: "Abertura de inscrições", texto: "..." }
 const NOTICIAS = [
   {
