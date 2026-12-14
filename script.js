@@ -95,6 +95,7 @@ document.getElementById("rodape").innerHTML = `
     </div>
     <div class="rodape-base"><div class="wrap">
       <p>&copy; ${new Date().getFullYear()} Instituto Técnico Médio Profissional AQSA. Todos os direitos reservados. NUIT: 0326598745.</p>
+      <p>Site oficial: <a href="https://institutoaqsa.github.io/">institutoaqsa.github.io</a></p>
       <p><a href="regulamento.html">Regulamento interno</a> &middot; <a href="contactos.html#perguntas">Perguntas frequentes</a></p>
     </div></div>
   </footer>`;
